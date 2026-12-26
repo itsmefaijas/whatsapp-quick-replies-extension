@@ -1,0 +1,4 @@
+body{width:340px;margin:0;font:14px/1.4 system-ui,"Segoe UI",Tahoma,sans-serif;color:#0B1F33}header{background:#0B1F33;color:#fff;padding:.6rem .8rem;display:flex;align-items:center;gap:.5rem}header strong{flex:1}header a{color:#bfe3fb;font-size:.85rem}
+.bar{padding:.5rem .8rem;display:grid;gap:.4rem}input{font:inherit;padding:.4rem .5rem;border:1px solid #c7d2dd;border-radius:.4rem;width:100%;box-sizing:border-box}
+ul{list-style:none;margin:0;padding:0 .4rem .5rem;max-height:340px;overflow:auto}li button{all:unset;display:block;width:100%;box-sizing:border-box;padding:.5rem .5rem;border-radius:.4rem;cursor:pointer}li button:hover,li button:focus{background:#e7f3fc;outline:none}
+li b{display:block}li span{display:block;color:#5b6b7b;font-size:.85rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#msg{padding:0 .8rem .6rem;color:#1b7a3c;min-height:1em;font-size:.85rem}#msg.err{color:#b3261e}

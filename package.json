@@ -1,0 +1,1 @@
+{ "name": "whatsapp-quick-replies-extension", "version": "1.0.0", "private": true, "description": "Chrome extension (MV3) for reply templates", "scripts": { "test": "node --test", "zip": "cd extension && zip -r ../quick-reply-templates.zip ." }, "devDependencies": { "jsdom": "^24.1.3" }, "author": "Faijas Thacharakkal", "license": "MIT" }

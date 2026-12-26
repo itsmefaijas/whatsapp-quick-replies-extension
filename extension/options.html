@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Quick reply templates</title><link rel="stylesheet" href="popup.css">
+<style>body{width:auto;max-width:760px;margin:0 auto;padding:0 1rem 2rem}textarea{font:inherit;width:100%;box-sizing:border-box;min-height:5rem;padding:.5rem;border:1px solid #c7d2dd;border-radius:.4rem}.t{border:1px solid #dfe6ee;border-radius:.6rem;padding:.6rem;margin:.6rem 0}.row{display:flex;gap:.4rem;flex-wrap:wrap;align-items:center}button,.btn{font:inherit;padding:.4rem .8rem;border:1px solid #c7d2dd;border-radius:.4rem;background:#fff;cursor:pointer}.primary{background:#1E9FE6;color:#fff;border-color:#1E9FE6}h1{margin:1rem 0 .3rem}</style></head>
+<body>
+<h1>Quick reply templates</h1>
+<p>Use <code>{name}</code>, <code>{date}</code>, <code>{time}</code> and <code>{day}</code> in your text; they are filled in when you paste. Templates are stored in this browser only.</p>
+<div class="row"><button class="primary" type="button" id="add">+ Add template</button><button type="button" id="exp">Export</button><label class="btn">Import<input type="file" id="imp" accept=".json" hidden></label><button type="button" id="reset">Restore examples</button></div>
+<p id="msg" aria-live="polite"></p>
+<div id="list"></div>
+<script src="templates.js"></script><script src="options.js"></script>
+</body></html>
