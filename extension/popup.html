@@ -1,9 +1,13 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><title>Quick replies</title><link rel="stylesheet" href="popup.css"></head>
 <body>
-<header><strong>Quick replies</strong><a href="options.html" target="_blank" id="manage">Manage</a></header>
-<div class="bar"><input id="q" type="search" placeholder="Search templates" aria-label="Search templates" autofocus><input id="name" placeholder="Customer name for {name} (optional)" aria-label="Customer name"></div>
+<header><strong>Quick replies</strong><select id="sort" aria-label="Order"><option value="order">My order</option><option value="used">Most used</option><option value="recent">Recently used</option></select><a href="options.html" target="_blank" id="manage">Manage</a></header>
+<div id="main">
+<div class="bar"><input id="q" type="search" placeholder="Search, or type / and a shortcut" aria-label="Search templates" autofocus><input id="name" placeholder="Customer name for {name} (optional)" aria-label="Customer name"></div>
+<div class="chips" id="cats" role="group" aria-label="Categories"></div>
 <ul id="list" aria-label="Templates"></ul>
+</div>
+<form id="vars" hidden><h2 id="vt"></h2><div id="vf"></div><p class="pv" id="pv" dir="auto"></p><div class="acts"><button type="submit" class="primary">Insert</button><button type="button" id="back">Back</button></div></form>
 <p id="msg" aria-live="polite"></p>
 <script src="templates.js"></script><script src="insert.js"></script><script src="popup.js"></script>
 </body></html>

@@ -16,10 +16,24 @@
 <header class="top"><h1>Quick Reply Templates</h1><p>Your saved replies, one click away in Chrome</p></header>
 <main>
 <section class="card"><h2>What it does</h2>
-<ul><li>Keep reply templates for greetings, prices, opening hours, payment details, follow-ups</li><li>Click one to put it in the message box you are typing in (WhatsApp Web, email, any site). You still press Send yourself.</li><li>Fill <code>{name}</code>, <code>{date}</code>, <code>{time}</code> and <code>{day}</code> automatically</li><li>Search, reorder, import and export; English and Arabic</li><li>Opens with Alt + Shift + R</li></ul>
+<ul><li>Keep reply templates for greetings, prices, opening hours, payment details, follow-ups</li><li>Click one to put it in the message box you are typing in (WhatsApp Web, email, any site). You still press Send yourself.</li><li>Fill <code>{name}</code>, <code>{greeting}</code>, <code>{date}</code>, <code>{time}</code>, <code>{tomorrow}</code> and more automatically, and get a box for your own words like <code>{price}</code> before pasting</li><li>Categories, favourites, shortcuts (type <code>/price</code>), and sorting by most used or recently used</li><li>Keyboard only: arrows to choose, Enter to paste, Esc to go back</li><li>Ready-made packs for shops, restaurants, services and Arabic replies</li><li>Search, reorder, duplicate, import and export; English and Arabic</li><li>Opens with Alt + Shift + R</li></ul>
 <p>It only runs on a page when you click a template (Chrome's <em>activeTab</em> permission). It has no server and no tracking; templates are stored in your browser.</p></section>
+<section class="card" id="try"><h2>Try it here</h2>
+<p class="muted">This works like the extension's popup. Pick a template and it goes into the practice box. Nothing is sent.</p>
+<div class="demo">
+  <div class="pop">
+    <input id="q" type="search" placeholder="Search, or type / and a shortcut" aria-label="Search templates">
+    <input id="name" placeholder="Customer name for {name}" aria-label="Customer name">
+    <div class="chips" id="cats" role="group" aria-label="Categories"></div>
+    <ul id="list" aria-label="Templates"></ul>
+    <form id="vars" hidden><strong id="vt"></strong><div id="vf"></div><p class="pv" id="pv" dir="auto"></p><button class="primary" type="submit">Insert</button> <button type="button" id="back">Back</button></form>
+  </div>
+  <div class="chat"><label for="box">Practice message box</label><textarea id="box" rows="7" dir="auto" placeholder="Your message appears here"></textarea><div class="row"><button type="button" id="copy">Copy</button><button type="button" id="clear">Clear</button></div><p class="note" id="dmsg" aria-live="polite">The extension puts the text where your cursor is. You check it and press Send yourself.</p></div>
+</div>
+</section>
 <section class="card"><h2>Install (free)</h2><ol><li><a href="https://github.com/itsmefaijas/whatsapp-quick-replies-extension/archive/refs/heads/main.zip">Download the code</a> and unzip it.</li><li>Open <code>chrome://extensions</code> and turn on <strong>Developer mode</strong>.</li><li>Click <strong>Load unpacked</strong> and choose the <code>extension</code> folder.</li><li>Pin "Quick Reply Templates" to the toolbar.</li></ol></section>
 <p class="note card">Not made by, or connected to, WhatsApp or Meta.</p>
 </main>
 <footer class="note">Built by Faijas Thacharakkal · <a href="https://github.com/itsmefaijas/whatsapp-quick-replies-extension">Source on GitHub</a> · MIT · <a href="https://github.com/itsmefaijas">More projects</a></footer>
+<script src="extension/templates.js"></script><script src="demo.js"></script>
 </body></html>
