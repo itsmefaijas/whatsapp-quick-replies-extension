@@ -27,8 +27,8 @@ test('popup: categories, shortcut search, keyboard, variable boxes and use count
   $('q').value = '/price'; $('q').dispatchEvent(new p.w.Event('input')); $('list').querySelector('button').click();
   assert.equal($('vars').hidden, false); const ins = $('vf').querySelectorAll('input'); assert.deepEqual([...ins].map(i => i.name), ['item', 'price']);
   ins[0].value = 'Oud perfume'; ins[0].dispatchEvent(new p.w.Event('input')); assert.equal($('pv').textContent, 'The price of Oud perfume is {price}. Would you like me to reserve one for you?');
-  ins[1].value = '12 OMR'; $('vars').dispatchEvent(new p.w.Event('submit', { cancelable: true })); await tick();
-  assert.equal(p.calls[1], 'The price of Oud perfume is 12 OMR. Would you like me to reserve one for you?'); assert.equal($('vars').hidden, true);
+  ins[1].value = '12 RO'; $('vars').dispatchEvent(new p.w.Event('submit', { cancelable: true })); await tick();
+  assert.equal(p.calls[1], 'The price of Oud perfume is 12 RO. Would you like me to reserve one for you?'); assert.equal($('vars').hidden, true);
   $('q').value = ''; $('q').dispatchEvent(new p.w.Event('input')); p.d.dispatchEvent(new p.w.KeyboardEvent('keydown', { key: 'ArrowDown' })); assert.equal($('list').querySelectorAll('.sel').length, 1);
   $('sort').value = 'used'; $('sort').dispatchEvent(new p.w.Event('change')); assert.equal(p.store.popupSort, 'used');
 });
