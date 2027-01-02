@@ -34,4 +34,4 @@ Not made by, or connected to, WhatsApp or Meta.
 
 ## License
 
-MIT © Faijas Thacharakkal
+MIT © Faijas · AutoTechServe
